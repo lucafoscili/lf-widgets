@@ -32,7 +32,7 @@ Built with modern standards and best practices in mind, LF Widgets offers a coll
 
 <div align="center">
 
-[![Next.js-deployed showcase](https://img.shields.io/badge/showcase-black?style=for-the-badge&logo=next.js&logoColor=black&label=Next.js&labelColor=white&color=black&link=https%3A%2F%2Fwww.lucafoscili.com%2Flf-widgets&link=https%3A%2F%2Fwww.lucafoscili.com%2Flf-widgets)](https://www.lucafoscili.com/lf-widgets)
+[![Showcase on GitHub Pages](https://img.shields.io/badge/showcase-black?style=for-the-badge&logo=github&logoColor=black&label=GitHub%20Pages&labelColor=white&color=black)](https://lucafoscili.github.io/lf-widgets/)
 
 </div>
 
@@ -344,7 +344,7 @@ For detailed information about LF Widgets, including architecture, framework, an
   - [LfPortal](https://github.com/lucafoscili/lf-widgets/blob/main/docs/framework/lf-portal.md)
   - [LfTheme](https://github.com/lucafoscili/lf-widgets/blob/main/docs/framework/lf-theme.md)
 
-For detailed information about each component, including available properties, events, and methods, please refer to the [showcase](https://www.lucafoscili.com/lf-widgets).
+For detailed information about each component, including available properties, events, and methods, please refer to the [showcase](https://lucafoscili.github.io/lf-widgets/).
 
 <div align="right">
 
