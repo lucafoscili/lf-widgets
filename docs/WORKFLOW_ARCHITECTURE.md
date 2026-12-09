@@ -17,11 +17,11 @@ publish-candidate.yaml (publishes to NPM with "rc" tag)
     ↓
 Merge candidate → main
     ↓
-bump-main.yaml (creates version bump PR, removes -rc suffix)
+publish-pages.yaml (deploys the showcase to GitHub Pages) + bump-main.yaml (creates version bump PR, removes -rc suffix)
     ↓
 Merge PR with "release:production" label
     ↓
-publish-main.yaml (publishes to NPM with "latest" tag)
+publish-main.yaml (publishes to NPM with "latest" tag) + publish-pages.yaml (redeploys the showcase)
 ```
 
 ---
@@ -124,7 +124,7 @@ publish-main.yaml (publishes to NPM with "latest" tag)
 
 - Uses `secrets.GITHUB_TOKEN` (auto-generated, scoped)
 - Uses `secrets.NPM_TOKEN` (required for publishing)
-- Environment protection (Development/Production)
+- Environment protection (Development/Production), and `github-pages`, whose deployment-branch policy admits `main` only: a deploy from any other branch is refused
 - No hardcoded credentials
 
 ## Best Practices

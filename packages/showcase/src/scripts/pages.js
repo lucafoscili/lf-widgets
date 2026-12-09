@@ -86,6 +86,10 @@ async function pages() {
     path.resolve(srcPath, "scripts/dev.js"),
     path.resolve(wwwPath, "scripts/dev.js"),
   );
+  copy(
+    path.resolve(srcPath, "favicon.svg"),
+    path.resolve(wwwPath, "favicon.svg"),
+  );
   writeIndex(imports);
 
   console.log("✨ Showcase assembled for GitHub Pages in www!");
