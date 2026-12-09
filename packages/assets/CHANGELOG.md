@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.1.0-rc.1](https://github.com/lucafoscili/lf-assets/compare/v3.1.0-rc.0...3.1.0-rc.1) (2026-12-09)
+
+
+### Features
+
+* **showcase:** publish the showcase on GitHub Pages ([e04ac77](https://github.com/lucafoscili/lf-assets/commit/e04ac7705ab1e03b29ad2072812a44ed98f112b7))
+
+
+
+
+
 # [3.1.0-rc.0](https://github.com/lucafoscili/lf-assets/compare/v3.0.0...3.1.0-rc.0) (2025-12-04)
 
 **Note:** Version bump only for package @lf-widgets/assets

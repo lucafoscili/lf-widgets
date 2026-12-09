@@ -3,6 +3,19 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.1.0-rc.1](https://github.com/lucafoscili/lf-widgets/compare/v3.1.0-rc.0...3.1.0-rc.1) (2026-12-09)
+
+
+### Features
+
+* **showcase:** open on the components and framework cards, the intro gone ([6a5fdeb](https://github.com/lucafoscili/lf-widgets/commit/6a5fdeb846842f698452e3027a1e060ab04e68ce))
+* **showcase:** publish the showcase on GitHub Pages ([e04ac77](https://github.com/lucafoscili/lf-widgets/commit/e04ac7705ab1e03b29ad2072812a44ed98f112b7))
+* **showcase:** the GitHub and npm links move into the header ([7006458](https://github.com/lucafoscili/lf-widgets/commit/7006458af068e8db733de397a88f1ca18219ece0))
+
+
+
+
+
 # [3.1.0-rc.0](https://github.com/lucafoscili/lf-widgets/compare/v3.0.0...3.1.0-rc.0) (2025-12-04)
 
 
