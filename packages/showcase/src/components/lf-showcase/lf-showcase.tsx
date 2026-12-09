@@ -73,7 +73,7 @@ export class LfShowcase {
     Framework: null,
   };
   @State() showScrollTop = false;
-  @State() useMockLlm = false;
+  @State() useMockLlm = true;
   //#endregion
 
   //#region Props
@@ -609,6 +609,9 @@ export class LfShowcase {
   async componentWillLoad() {
     this.#framework = await awaitFramework(this);
     this.isDarkMode = this.#framework.theme.get.current().isDark;
+    if (this.useMockLlm) {
+      enableMockLLM(this.#framework, { mode: "echo" });
+    }
 
     const icons = this.#framework.theme.get.icons();
     this.datasets.Components = LF_SHOWCASE_COMPONENTS(icons);
