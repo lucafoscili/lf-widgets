@@ -22,7 +22,6 @@ import {
 import { disableMockLLM, enableMockLLM } from "../../utils/llm.mock";
 import { awaitFramework } from "../../utils/setup";
 import { ComponentTemplate } from "./components/component-template";
-import { DashboardData, fetchDashboardData } from "./helpers/dashboard.api";
 import { FrameworkTemplate } from "./components/framework-template";
 import {
   LfShowcaseDatasets,
@@ -30,7 +29,6 @@ import {
   LfShowcaseViews,
 } from "./lf-showcase-declarations";
 import {
-  LF_DOC,
   LF_SHOWCASE_COMPONENTS,
   LF_SHOWCASE_FRAMEWORK,
 } from "./lf-showcase-fixtures";
@@ -67,7 +65,6 @@ export class LfShowcase {
     Components: "",
     Framework: "",
   };
-  @State() dashboardData: DashboardData | null = null;
   @State() debugInfo: LfDebugLifecycleInfo;
   @State() isDarkMode: boolean;
   @State() isDrawerDocked = false;
@@ -215,11 +212,6 @@ export class LfShowcase {
           }
         }}
       >
-        <lf-article
-          class={bemClass("showcase", "intro")}
-          lfDataset={LF_DOC(this.#framework, this.dashboardData)}
-          part="intro"
-        ></lf-article>
         <div class={bemClass("showcase", "links")}>
           <lf-button
             aria-label="Open GitHub Repository"
@@ -620,11 +612,6 @@ export class LfShowcase {
   async componentWillLoad() {
     this.#framework = await awaitFramework(this);
     this.isDarkMode = this.#framework.theme.get.current().isDark;
-
-    // Fetch dashboard data from APIs (non-blocking)
-    fetchDashboardData().then((data) => {
-      this.dashboardData = data;
-    });
 
     const icons = this.#framework.theme.get.icons();
     this.datasets.Components = LF_SHOWCASE_COMPONENTS(icons);

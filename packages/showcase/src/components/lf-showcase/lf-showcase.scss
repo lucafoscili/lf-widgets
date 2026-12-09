@@ -82,24 +82,6 @@ $gap: 1.5em;
     }
   }
 
-  &__intro {
-    & {
-      --lf-article-margin: 1em auto;
-      --lf-article-padding: 1.25em 2em;
-
-      -webkit-backdrop-filter: none;
-      backdrop-filter: none;
-      background: none;
-      box-sizing: border-box;
-    }
-
-    &::part(article) {
-      backdrop-filter: blur(0);
-      -webkit-backdrop-filter: blur(0);
-      background: none;
-    }
-  }
-
   &__link {
     backdrop-filter: unset;
     -webkit-backdrop-filter: unset;
