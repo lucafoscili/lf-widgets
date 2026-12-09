@@ -1,13 +1,4 @@
-import {
-  LfArticleDataset,
-  LfDataDataset,
-  LfFrameworkInterface,
-  LfThemeIconRegistry,
-} from "@lf-widgets/foundations";
-import { DashboardData } from "./helpers/dashboard.api";
-import { buildDashboardDataset } from "./helpers/dashboard.builder";
-
-// version is now imported directly as LF_WIDGETS_VERSION
+import { LfDataDataset, LfThemeIconRegistry } from "@lf-widgets/foundations";
 
 /**
  * Creates a dataset of component definitions for the LF Showcase.
@@ -424,29 +415,4 @@ export const LF_SHOWCASE_FRAMEWORK = (
       },
     ],
   };
-};
-/**
- * Creates the main documentation/dashboard dataset for the showcase intro.
- * Supports dynamic data from GitHub/npm APIs when available.
- *
- * @param framework - The LF Framework interface
- * @param dashboardData - Optional API data (GitHub stats, npm stats, etc.)
- * @returns {LfArticleDataset} A rich dashboard dataset
- */
-export const LF_DOC = (
-  framework: LfFrameworkInterface,
-  dashboardData?: DashboardData | null,
-): LfArticleDataset => {
-  const icons = framework.theme.get.icons();
-
-  // Count components and framework services for stats
-  const componentCount = LF_SHOWCASE_COMPONENTS(icons).nodes.length;
-  const frameworkCount = LF_SHOWCASE_FRAMEWORK(icons).nodes.length;
-
-  return buildDashboardDataset(
-    framework,
-    dashboardData ?? null,
-    componentCount,
-    frameworkCount,
-  );
 };
