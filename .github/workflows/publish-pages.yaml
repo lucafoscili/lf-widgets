@@ -1,0 +1,63 @@
+name: Publish Showcase (GitHub Pages)
+
+on:
+  # Release: every push to main deploys the showcase
+  push:
+    branches:
+      - main
+
+  # Dry run: pull requests build the Pages artifact without deploying it
+  pull_request:
+    branches:
+      - candidate
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup
+        uses: ./.github/actions/setup
+        with:
+          node-version: "18.x"
+          install-immutable: "true"
+
+      - name: Build Packages
+        run: yarn build
+
+      - name: Assemble Showcase
+        run: yarn build:pages
+
+      - name: Upload Pages Artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: packages/showcase/www
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
