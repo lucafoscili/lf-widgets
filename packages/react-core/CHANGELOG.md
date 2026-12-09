@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.1.0](https://github.com/lucafoscili/lf-widgets/compare/v3.0.0...3.1.0) (2026-12-09)
+
+
+### Features
+
+* **showcase:** publish the showcase on GitHub Pages ([a941381](https://github.com/lucafoscili/lf-widgets/commit/a9413819f4d9554ef07d5d45a9a74a34c55c4985))
+
+
+
+
+
 # [3.1.0-rc.0](https://github.com/lucafoscili/lf-widgets/compare/v3.0.0...3.1.0-rc.0) (2025-12-04)
 
 **Note:** Version bump only for package @lf-widgets/react-core

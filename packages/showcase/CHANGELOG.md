@@ -3,6 +3,32 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.1.0](https://github.com/lucafoscili/lf-widgets/compare/v3.0.0...3.1.0) (2026-12-09)
+
+
+### Bug Fixes
+
+* Adopt and release shared styles in lifecycle hooks ([e09485e](https://github.com/lucafoscili/lf-widgets/commit/e09485efc82d242b1853d5e866a67416a565b65e))
+
+
+### Features
+
+* Add lf-accordion as supported shape and dependency ([b145ae6](https://github.com/lucafoscili/lf-widgets/commit/b145ae6a63ab596d26621597b772a95eba689dd6))
+* Add message attachments chipset to chat toolbar ([ace986c](https://github.com/lucafoscili/lf-widgets/commit/ace986c8df389d80ca26252d6f6ed6e00138280f))
+* Add neon glow effect to LfEffects system ([f900c45](https://github.com/lucafoscili/lf-widgets/commit/f900c45cdd77378afdf8a237ae318dd981ba36bf))
+* Centralize global styles adoption for shadow roots ([9c434a1](https://github.com/lucafoscili/lf-widgets/commit/9c434a1e9a08d33306cec1aca7996b8de9da4acc))
+* Refactor effects system: layer manager, composable attributes, and neon glow ([fa73a99](https://github.com/lucafoscili/lf-widgets/commit/fa73a996fe72b2450ed24e5e048ccd414631991e))
+* Refactor lf-chat to use unified lfConfig and add tool toggling ([f5c080d](https://github.com/lucafoscili/lf-widgets/commit/f5c080de26ff7515833286d2785c9e41f9d250c7))
+* Refactor tilt effect to use composed transform variable ([194302d](https://github.com/lucafoscili/lf-widgets/commit/194302d62cd5c5515433c2b77a04ad51cf1f89f0))
+* **showcase:** open on the components and framework cards, the intro gone ([8a87303](https://github.com/lucafoscili/lf-widgets/commit/8a873030d2b9158e38d0a2f6175bbfa953a080b9))
+* **showcase:** publish the showcase on GitHub Pages ([a941381](https://github.com/lucafoscili/lf-widgets/commit/a9413819f4d9554ef07d5d45a9a74a34c55c4985))
+* **showcase:** the GitHub and npm links move into the header ([1bad125](https://github.com/lucafoscili/lf-widgets/commit/1bad1258593a7f68bcc8c519759d0d1f0df67b54))
+* **showcase:** the mock LLM on by default, the signature as favicon ([68ea552](https://github.com/lucafoscili/lf-widgets/commit/68ea552be668d5267562a5a5a3562fe07f7ea1bf))
+
+
+
+
+
 # [3.1.0-rc.0](https://github.com/lucafoscili/lf-widgets/compare/v3.0.0...3.1.0-rc.0) (2025-12-04)
 
 
