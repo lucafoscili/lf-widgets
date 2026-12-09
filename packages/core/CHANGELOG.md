@@ -3,6 +3,38 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.1.0](https://github.com/lucafoscili/lf-widgets/compare/v3.0.0...3.1.0) (2026-12-09)
+
+
+### Bug Fixes
+
+* Improve event handling in LfChip component ([5729724](https://github.com/lucafoscili/lf-widgets/commit/572972454af94ca6faaf267e08599d573b49bf5f))
+* Refactor .token.code styles for flexibility ([222a363](https://github.com/lucafoscili/lf-widgets/commit/222a363f663d2f4cb1bd0bfaebc8b5fde7f48cfb))
+* Remove overflow hidden from lf-checkbox host ([b347fa7](https://github.com/lucafoscili/lf-widgets/commit/b347fa746a4adc32d58bd0b0e5e317561fa67ce5))
+* Update scrollbar styles for shadow DOM support ([03753ee](https://github.com/lucafoscili/lf-widgets/commit/03753ee74239e92481d68ad5eee55b41bd5dc4aa))
+
+
+### Features
+
+* Add agent mode and robust tool call deduplication to lf-chat ([e0a08fa](https://github.com/lucafoscili/lf-widgets/commit/e0a08fa3853d174e526cba5fb9fda93d6fb4a130))
+* Add lf-accordion as supported shape and dependency ([b145ae6](https://github.com/lucafoscili/lf-widgets/commit/b145ae6a63ab596d26621597b772a95eba689dd6))
+* Add message attachments chipset to chat toolbar ([ace986c](https://github.com/lucafoscili/lf-widgets/commit/ace986c8df389d80ca26252d6f6ed6e00138280f))
+* Add neon glow effect to LfEffects system ([f900c45](https://github.com/lucafoscili/lf-widgets/commit/f900c45cdd77378afdf8a237ae318dd981ba36bf))
+* Add register/unregister API for ripple effect ([960a4e8](https://github.com/lucafoscili/lf-widgets/commit/960a4e8f72aa90d28b77cd33f18b8aa0918c9eb4))
+* Add theme and debug tools to LLM framework ([6f43bc1](https://github.com/lucafoscili/lf-widgets/commit/6f43bc1800ab7d6a7ca314154e731c442c460e9f))
+* Centralize global styles adoption for shadow roots ([9c434a1](https://github.com/lucafoscili/lf-widgets/commit/9c434a1e9a08d33306cec1aca7996b8de9da4acc))
+* Enable theme-based effect registration and cleanup ([8a77e28](https://github.com/lucafoscili/lf-widgets/commit/8a77e2806ed3bb892e8018be4b3e48ff1a9cbd7b))
+* Enhance lightbox content styling ([eb31d92](https://github.com/lucafoscili/lf-widgets/commit/eb31d92f0b68776cd8b8d32e849672dbfaf61bfb))
+* Refactor effects system: layer manager, composable attributes, and neon glow ([fa73a99](https://github.com/lucafoscili/lf-widgets/commit/fa73a996fe72b2450ed24e5e048ccd414631991e))
+* Refactor lf-chat to use unified lfConfig and add tool toggling ([f5c080d](https://github.com/lucafoscili/lf-widgets/commit/f5c080de26ff7515833286d2785c9e41f9d250c7))
+* Refactor ripple effect registration for material layout ([8b0a986](https://github.com/lucafoscili/lf-widgets/commit/8b0a98677fc56cbdece2701b390ca6e2a942c4f5))
+* Refactor tilt effect to use composed transform variable ([194302d](https://github.com/lucafoscili/lf-widgets/commit/194302d62cd5c5515433c2b77a04ad51cf1f89f0))
+* **showcase:** publish the showcase on GitHub Pages ([a941381](https://github.com/lucafoscili/lf-widgets/commit/a9413819f4d9554ef07d5d45a9a74a34c55c4985))
+
+
+
+
+
 # [3.1.0-rc.0](https://github.com/lucafoscili/lf-widgets/compare/v3.0.0...3.1.0-rc.0) (2025-12-04)
 
 
