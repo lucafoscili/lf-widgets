@@ -43,6 +43,7 @@
   "scripts": {
     "prepublishOnly": "node ./src/scripts/prepublish.js",
     "build": "yarn clean && npx stencil build --docs",
+    "build:pages": "node ./src/scripts/pages.js",
     "clean": "node ./src/scripts/clean.js",
     "dev": "yarn build && vite",
     "dev:stencil": "yarn build && npx stencil build --dev --watch --serve",

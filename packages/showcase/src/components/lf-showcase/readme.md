@@ -29,7 +29,6 @@ Represents a showcase component for displaying and navigating through multiple s
 | `"drawer-button"`   |             |
 | `"github"`          |             |
 | `"header"`          |             |
-| `"intro"`           |             |
 | `"llm-mock-button"` |             |
 | `"npm"`             |             |
 | `"scroll-to-top"`   |             |

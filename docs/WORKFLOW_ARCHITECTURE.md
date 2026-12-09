@@ -70,6 +70,15 @@ publish-main.yaml (publishes to NPM with "latest" tag)
 - **Environment:** Production
 - **Safety features:** Same as candidate workflow
 
+#### `publish-pages.yaml`
+
+- **Trigger:** Push to `main` (deploys), pull requests to `candidate` or `main` (build only, a dry run), manual
+- **Target:** GitHub Pages, at `https://lucafoscili.github.io/lf-widgets/`
+- **Environment:** github-pages
+- **Actions:**
+  - Builds the packages, then `yarn build:pages` assembles the static showcase in `packages/showcase/www`
+  - The Stencil builds are copied whole, since their lazy loaders fetch entry chunks next to themselves; an import map resolves the `@lf-widgets/*` specifiers, and foundations is bundled into one module
+
 ---
 
 ### 3. Quality Assurance Workflows

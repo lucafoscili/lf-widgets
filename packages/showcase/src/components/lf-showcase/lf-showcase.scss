@@ -82,36 +82,6 @@ $gap: 1.5em;
     }
   }
 
-  &__intro {
-    & {
-      --lf-article-margin: 1em auto;
-      --lf-article-padding: 1.25em 2em;
-
-      -webkit-backdrop-filter: none;
-      backdrop-filter: none;
-      background: none;
-      box-sizing: border-box;
-    }
-
-    &::part(article) {
-      backdrop-filter: blur(0);
-      -webkit-backdrop-filter: blur(0);
-      background: none;
-    }
-  }
-
-  &__link {
-    backdrop-filter: unset;
-    -webkit-backdrop-filter: unset;
-    padding: 1em;
-  }
-
-  &__links {
-    display: flex;
-    justify-content: center;
-    margin-bottom: calc($gap / 2);
-  }
-
   &__navigation {
     & {
       @include lf-el-transition("bouncy", "height");
