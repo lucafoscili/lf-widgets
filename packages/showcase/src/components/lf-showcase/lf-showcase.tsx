@@ -200,7 +200,7 @@ export class LfShowcase {
     }
   }
   #prepContent = (): VNode => {
-    const { bemClass, get } = this.#framework.theme;
+    const { bemClass } = this.#framework.theme;
 
     return (
       <div
@@ -212,39 +212,6 @@ export class LfShowcase {
           }
         }}
       >
-        <div class={bemClass("showcase", "links")}>
-          <lf-button
-            aria-label="Open GitHub Repository"
-            class={bemClass("showcase", "link")}
-            lfIcon={get.icon("brandGithub")}
-            lfLabel="GitHub"
-            lfStyling="floating"
-            lfUiSize="small"
-            lfUiState="secondary"
-            onClick={() =>
-              window.open("https://github.com/lucafoscili/lf-widgets", "_blank")
-            }
-            part="github"
-            title="Open GitHub Repository"
-          ></lf-button>
-          <lf-button
-            aria-label="Open npm Package"
-            class={bemClass("showcase", "link")}
-            lfIcon={get.icon("brandNpm")}
-            lfLabel="npm"
-            lfStyling="floating"
-            lfUiSize="small"
-            lfUiState="secondary"
-            onClick={() =>
-              window.open(
-                "https://www.npmjs.com/package/@lf-widgets/core",
-                "_blank",
-              )
-            }
-            part="npm"
-            title="Open npm Package"
-          ></lf-button>
-        </div>
         {this.#prepSection("Components")}
         {this.#prepSection("Framework")}
       </div>
@@ -334,6 +301,35 @@ export class LfShowcase {
         title={drawerLabel}
       ></lf-button>
     );
+  };
+  #prepLinks = (className?: string): VNode[] => {
+    const { get } = this.#framework.theme;
+
+    const githubLabel = "Open GitHub Repository";
+    const npmLabel = "Open npm Package";
+    const open = (href: string) => () =>
+      window.open(href, "_blank", "noopener");
+
+    return [
+      <lf-button
+        aria-label={githubLabel}
+        class={className || ""}
+        lfIcon={get.icon("brandGithub")}
+        lfStyling="icon"
+        onClick={open("https://github.com/lucafoscili/lf-widgets")}
+        part="github"
+        title={githubLabel}
+      ></lf-button>,
+      <lf-button
+        aria-label={npmLabel}
+        class={className || ""}
+        lfIcon={get.icon("brandNpm")}
+        lfStyling="icon"
+        onClick={open("https://www.npmjs.com/package/@lf-widgets/core")}
+        part="npm"
+        title={npmLabel}
+      ></lf-button>,
+    ];
   };
   #prepLlmMockToggler = (className?: string): VNode => {
     const { get } = this.#framework.theme;
@@ -445,7 +441,7 @@ export class LfShowcase {
         <div class={bemClass("drawer", "slot")} slot="content">
           <lf-image
             class={bemClass("drawer", "logo")}
-            lfValue={get.icon("lfWebsite")}
+            lfValue={get.icon("lfSignature")}
           ></lf-image>
           <lf-tree
             class={bemClass("drawer", "tree")}
@@ -509,6 +505,7 @@ export class LfShowcase {
             {this.#prepDrawerToggler(bemClass("header", "button"))}
           </div>
           <div class={bemClass("header", "right")}>
+            {this.#prepLinks(bemClass("header", "button"))}
             {this.#prepThemeToggler(bemClass("header", "button"))}
             {this.#prepLlmMockToggler(bemClass("header", "button"))}
           </div>

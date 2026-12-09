@@ -82,18 +82,6 @@ $gap: 1.5em;
     }
   }
 
-  &__link {
-    backdrop-filter: unset;
-    -webkit-backdrop-filter: unset;
-    padding: 1em;
-  }
-
-  &__links {
-    display: flex;
-    justify-content: center;
-    margin-bottom: calc($gap / 2);
-  }
-
   &__navigation {
     & {
       @include lf-el-transition("bouncy", "height");
