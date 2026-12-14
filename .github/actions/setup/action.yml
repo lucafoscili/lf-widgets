@@ -20,8 +20,6 @@ runs:
         node-version: ${{ inputs.node-version }}
         registry-url: "https://registry.npmjs.org"
         always-auth: true
-      env:
-        NPM_TOKEN: ${{ env.NPM_TOKEN }}
 
     - name: Clear Yarn cache
       shell: bash
