@@ -26,6 +26,12 @@ jobs:
 
     runs-on: ubuntu-latest
     environment: Production
+    # id-token: npm trusted publishing (OIDC); contents: tag push and release.
+    permissions:
+      contents: write
+      id-token: write
+      issues: read
+      pull-requests: read
 
     steps:
       - name: Checkout Repository
@@ -81,10 +87,8 @@ jobs:
       - name: Setup and Build
         uses: ./.github/actions/setup
         with:
-          node-version: "18.x"
+          node-version: "22.x"
           install-immutable: "true"
-        env:
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
         if: steps.verify_release.outputs.should_publish == 'true'
 
       - name: Build Packages
@@ -99,14 +103,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-        if: steps.verify_release.outputs.should_publish == 'true'
-
-      - name: Setup NPM Authentication
-        run: |
-          echo "//registry.npmjs.org/:_authToken=${{ secrets.NPM_TOKEN }}" > ~/.npmrc
-          echo "registry=https://registry.npmjs.org/" >> ~/.npmrc
-          echo "always-auth=true" >> ~/.npmrc
-          chmod 600 ~/.npmrc
         if: steps.verify_release.outputs.should_publish == 'true'
 
       - name: Check if Packages Need Publishing
@@ -134,9 +130,8 @@ jobs:
         if: steps.verify_release.outputs.should_publish == 'true' && steps.check_publish.outputs.needs_publish == 'true'
         id: publish
         run: |
+          set -o pipefail
           npx lerna publish from-package --yes --dist-tag latest | tee lerna-output.log
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       - name: Extract Version from Lerna Output
         if: steps.verify_release.outputs.should_publish == 'true' && steps.check_publish.outputs.needs_publish == 'true'
